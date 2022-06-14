@@ -1,19 +1,29 @@
-# <img src="images/wiki-header.png" width="100%" alt="banner">
+## Weekly Nerds
+-   [Introductie](./Weekly-Nerds)
+-   [Cyd Stumpel](./Cyd-Stumpel)
+-   [Alvaro Montoro](./Alvaro-Montoro)
+-   [Fenna de Wilde](./Fenna-de-Wilde)
+-   <s>Rik Schennink</s> *Geannuleerd*
+-   [Krijn Hoetmer](./Krijn-Hoetmer)
+-   [Vitaly Friedman](./Vitaly-Friedman)
+-   <s>Chanel</s> *Gemist*
+-   [Léonie Watson](./Léonie-Watson)
+-   [Rian Rietveld](./Rian-Rietveld)
 
-👋
+## Weekly Mingle
+-   [DEPT](./DEPT)
+-   [De Voorhoede](./De-Voorhoede)
+-   [Build In Amsterdam](./Build-In-Amsterdam)
+-   [Label A](./Label-A)
 
-In deze Wiki documenteer ik de Product Biografie van mijn project voor de Meesterproef van de Minor Web! Welkom!
 
-Ik heb samen met @JeanyDeVries gewerkt aan het project [Ilojo Bar](https://github.com/cmda-minor-web-cases/ilojo-bar)
+## Artikelen
+-   [Require vs. import](./Require-vs-import)
 
-In de sidebar hier rechts kun je navigeren naar elk onderdeel van deze documentatie. 
-
-<br>
-Vragen? Of een goed idee? Stuur gerust een mail naar: jorn1veltrop@gmail.com of maak een [issue](https://github.com/jornveltrop/ilojo-bar/issues) aan. 
 
 ---
 
 **Auteur:** Jorn Veltrop <br>
 **Minor:** CMDA minor web development  <br>
-**Datum:** 31 - 5 - 2022 <br>
+**Datum:** 14 - 6 - 2022 <br>
 **Schooljaar:** 3

@@ -1,4 +1,17 @@
 # Alvaro Montoro
-Cyd is zoals ze zelf zegt
+**CSS Legend**
 
-Cyd heeft me verbaasd. Ik ben net zoals Cyd zelfsstandig ondernemer. 
+- React
+- Accessibility (contrast, subtitels)
+- Coding
+- Styling
+
+Simpson met CSS (in Codepen)
+
+Svg laadt soms sneller door optimalisatie browser
+Terwijl SVG soms groter is
+
+Maakt Only-CSS game
+
+Counter-reset element
+Counter in CSS

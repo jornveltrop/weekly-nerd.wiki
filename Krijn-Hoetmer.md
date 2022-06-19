@@ -1,4 +1,18 @@
 # Krijn Hoetmer
-Cyd is zoals ze zelf zegt
+**Front & back-end developer**
+(Houdt van badminton)
 
-Cyd heeft me verbaasd. Ik ben net zoals Cyd zelfsstandig ondernemer. 
+Score bored? Score board!
+QR code op scherm
+Voor tel systeem badminton
+
+Feedback vragen en open vragen
+
+Een web app is nooit af
+
+- HTML first > snel
+- Keep it simple
+- Progressive enhanchement
+- Wat je bedenkt wordt misbruikt
+     - kleur contrast
+- Doorontwikkelen is moeilijk 

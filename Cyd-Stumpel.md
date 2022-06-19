@@ -1,4 +1,17 @@
 # Cyd Stumpel
-Cyd is zoals ze zelf zegt
+**Designing as a developer**
 
-Cyd heeft me verbaasd. Ik ben net zoals Cyd zelfsstandig ondernemer. 
+Cyd is freelancer
+- Awwwards
+
+**Design proces:**
+-	Accessibility
+-	Responsive design
+-	Gebruikersonderzoek
+-	Formulieren
+
+**Projecten:**
+- Viewmasters
+- WeTransfer
+  
+Webpack voor WordPress sites

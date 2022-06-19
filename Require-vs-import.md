@@ -9,7 +9,7 @@ Je bent ze misschien allebei wel eens tegen gekomen, ik in ieder geval wel. Maar
 
 ## Require
 Om daar achter te komen moeten we eerst kijken wat Require() precies doet.
-Require gebruik je om modules in je code te ontsluiten. Vervolgens kan je functies die in deze modules geschreven zijn gebruiken. Dit kunnen ingebouwden core NodeJS modules zijn zoals 'http', maar ook community modules die je via NPM kan installeren of lokale (eigen geschreven) modules.
+Require gebruik je om modules in je code te ontsluiten. Vervolgens kan je functies die in deze modules geschreven zijn gebruiken. Dit kunnen ingebouwde core NodeJS modules zijn zoals 'http', maar ook community modules die je via NPM kan installeren of lokale (eigen geschreven) modules.
 
 #### Syntax:
 
@@ -62,7 +62,7 @@ In tegen stelling tot import. Deze moet bovenaan gedefinieerd worden, anders kri
 ### 3. Conditional
 Require statements kunnen dus overal staan, maar mogen ook conditionally worden aangeroepen. Zo kun je een module inladen in een IF-statement. Modules kunnen dit niet.
 
-Require (✅)
+Require ✅
 
 ```javascript
 if(number > 1){

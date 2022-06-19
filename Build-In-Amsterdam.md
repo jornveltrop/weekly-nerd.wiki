@@ -1,3 +1,9 @@
 # Build In Amsterdam
+Design and development agency
 
-Tijdens de minor Web Design and Development kregen we regelmatig Weekly Nerds aangeboden. Intressante mensen uit het werkveld met ieder zijn eigen expertise. Dit zijn mijn aantekeningen van de talks.
+**Folkert-Jan**
+
+- Veel e-commerce
+- Mooie animaties, visueel code bedrijf
+
+Mooi kantoor, ondanks het irritante geluid van de regen op de golfplaten op het dak. Folkert gaf een live-coding voorbeeld van scrolling parralax effect, erg nice!

@@ -19,21 +19,21 @@ De syntax die promise gebruikt wanneer het gelukt is, is .then() en als er een e
 
 ```javascript
 const promise = new Promise( (resolve, reject) => {
-	let number = 1
-	if (number = 1) {
-		resolve(number)
-	} else {
-		reject('error')
-	}
+  let number = 1
+  if (number = 1) {
+    resolve(number)
+  } else {
+    reject('error')
+  }
 })
 
-promise
-	.then((response) => {
+  promise
+    .then((response) => {
       console.log(response)
-	})
-	.catch((err) => {
+    })
+    .catch((err) => {
       console.log(err)
-  })
+    })
 
 ```
 
@@ -49,25 +49,25 @@ De syntax die async await gebruikt is try{} en als er een error is wordt deze op
 
 ```javascript
 const promiseFunc = () => {
-	const promise = new Promise((resolve, reject) => {
-      let number = 1
-      if (number = 1) {
-        resolve(number)
-      } else {
-        reject('error')
-      }
-    })
+  const promise = new Promise((resolve, reject) => {
+    let number = 1
+    if (number = 1) {
+      resolve(number)
+    } else {
+      reject('error')
+    }
+  })
 
-    return promise
+  return promise
 }
  
 const setPromise = async () => {
-    try {
-      let response = await promiseFunc()
-      console.log(response)
-    } catch (err) {
-      console.log(err)
-    }
+  try {
+    let response = await promiseFunc()
+    console.log(response)
+  } catch (err) {
+    console.log(err)
+  }
 }
  
 setPromise()

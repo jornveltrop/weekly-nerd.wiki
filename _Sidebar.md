@@ -19,4 +19,5 @@
 
 ## Artikelen
 -   [Require vs. import](./Require-vs-import)
+-   [Progressive Enhancement vs. Graceful Degradation](./PE-vs-GD)
 

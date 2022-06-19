@@ -1,3 +1,8 @@
+## Artikelen
+-   [Require vs. import](./Require-vs-import)
+-   [Progressive Enhancement vs. Graceful Degradation](./PE-vs-GD)
+-   [Promise vs. Async await](./promise-vs-async-await)
+
 ## Weekly Nerds
 -   [Introductie](./Weekly-Nerds)
 -   [Cyd Stumpel](./Cyd-Stumpel)
@@ -10,20 +15,8 @@
 -   [Léonie Watson](./Léonie-Watson)
 -   [Rian Rietveld](./Rian-Rietveld)
 
-## Weekly Mingle
+### Weekly Mingle
 -   [DEPT](./DEPT)
 -   [De Voorhoede](./De-Voorhoede)
 -   [Build In Amsterdam](./Build-In-Amsterdam)
 -   [Label A](./Label-A)
-
-
-## Artikelen
--   [Require vs. import](./Require-vs-import)
-
-
----
-
-**Auteur:** Jorn Veltrop <br>
-**Minor:** CMDA minor web development  <br>
-**Datum:** 14 - 6 - 2022 <br>
-**Schooljaar:** 3

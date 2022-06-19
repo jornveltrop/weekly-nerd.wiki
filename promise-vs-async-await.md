@@ -76,7 +76,7 @@ setPromise()
 
 
 ## Conclusie
-Het verschil tussen Promise en Async await zit 'm dus vooral in de syntax. Bij Async await is deze logischer.
+Het verschil tussen Promise en Async await zit 'm dus vooral in de syntax. Bij Async await is deze logischer en beter te lezen.
 
 ----
 ### Bronnen

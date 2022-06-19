@@ -1,3 +1,10 @@
 # Label A
+Design, development & data
 
-Tijdens de minor Web Design and Development kregen we regelmatig Weekly Nerds aangeboden. Intressante mensen uit het werkveld met ieder zijn eigen expertise. Dit zijn mijn aantekeningen van de talks.
+**Gavin Ligthart**
+
+- Veel data & mobiliteit klanten
+- Gebruiken React, Next & Typescript
+- Binnenkort samenvoegen met ACE (Groot digital media bedrijf)
+
+Er waren weinig mensen op kantoor, waarschijnlijk omdat het heerlijk weer was. Ze hadden een leuke introductie opdracht over TypeScript bedacht. Erg nice!
